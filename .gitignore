@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+*.egg-info/
+.env
+kc_house_data.csv
+dataset.csv
+.DS_Store
